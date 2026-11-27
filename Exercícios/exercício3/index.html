@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Hotel</title>
+</head>
+<body>
+    <main>
+        <form action="">
+            <label for="" class="block_label">Nome Hóspede</label>
+            <input type="text" name="nomeHospede" id="nomeHospede" required class="block">
+
+            <label for="tipoQuarto" class="block_label">Tipo Quarto</label>
+            <select name="tipoQuarto" id="tipoQuarto" required class="block">
+                <option value="#" selected disabled>Selecione</option>
+                <option value="standart">Standart</option>
+                <option value="suite">Suíte</option>
+            </select>
+
+            <label for="quantidadeDiarias" class="block_label">Quantidade de Diárias</label>
+            <input type="number" name="quantidadeDiarias" id="quantidadeDiarias" required class="block">
+
+            <label for="" class="block_label">Deseja café da manhã?</label>
+            <input type="radio" name="cafe" id="sim">
+            <label for="sim">Sim</label>
+            <input type="radio" name="cafe" id="nao">
+            <label for="nao">Não</label>
+        </form>
+    </main>
+</body>
+</html>
